@@ -1,1 +1,0 @@
-This wiki will contain some info regarding the salvage minigame.
