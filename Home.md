@@ -1,1 +1,1 @@
-Welcome to the FFPS_Salvage2020 wiki!
+This wiki will contain some small info about the salvage minigame.
